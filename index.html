@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fashion Boutique - Online Clothing Store</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="logo">Fashion Boutique</div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#products">Shop</a></li>
+        <li><a href="#cart">Cart (<span id="cart-count">0</span>)</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Welcome to Fashion Boutique</h1>
+    <p>Discover the latest trends in fashion!</p>
+    <input type="text" id="search-bar" placeholder="Search products...">
+  </section>
+  <!-- Products Section -->
+  <section id="products" class="products">
+    <h2>Our Collection</h2>
+    <div class="product-grid">
+      <!-- Product 1 -->
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="T-Shirt">
+        <h3>Classic T-Shirt</h3>
+        <p>$19.99</p>
+        <button onclick="addToCart('Classic T-Shirt', 19.99)">Add to Cart</button>
+      </div>
+      <!-- Product 2 -->
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Jeans">
+        <h3>Denim Jeans</h3>
+        <p>$39.99</p>
+        <button onclick="addToCart('Denim Jeans', 39.99)">Add to Cart</button>
+      </div>
+      <!-- Product 3 -->
+      <div class="product-card">
+        <img src="https://via.placeholder.com/200" alt="Jacket">
+        <h3>Leather Jacket</h3>
+        <p>$79.99</p>
+        <button onclick="addToCart('Leather Jacket', 79.99)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+  <!-- Cart Section -->
+  <section id="cart" class="cart">
+    <h2>Your Cart</h2>
+    <ul id="cart-items"></ul>
+    <p>Total: $<span id="cart-total">0.00</span></p>
+    <button onclick="checkout()">Checkout</button>
+  </section>
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Fashion Boutique. All rights reserved.</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
